@@ -1,0 +1,4 @@
+*.mp4
+*.wav
+*.rgb
+__pycache__/
